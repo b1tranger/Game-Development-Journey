@@ -5,8 +5,8 @@
 ### # Other Game Repo
 - [2D-Game_DSA-project)](https://github.com/b1tranger/2D-Game_DSA-project)
 - [IP_Lab_Project_2D_Game](https://github.com/b1tranger/IP_Lab_Project_2D_Game)
-- https://github.com/b1tranger/CGMLabProject_2DGame
-- https://github.com/b1tranger/CSE0613312-AI-Lab/tree/main/project
+- [CGMLabProject_2DGame](https://github.com/b1tranger/CGMLabProject_2DGame) | https://bitranger.itch.io/the-wenderer
+- [CSE0613312-AI-Lab](https://github.com/b1tranger/CSE0613312-AI-Lab/tree/main/project)
 
 ### # resources
 - [raylib.resources.md](https://github.com/b1tranger/Game-Development-Journey/blob/main/Raylib_Games/raylib.resources.md)
